@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.0](https://github.com/loonghao/umbrella_maya_plugin/compare/v0.3.2...v0.4.0) (2026-12-14)
+
+
+### Features
+
+* **detect:** recover base64-encoded scriptNode payloads in Maya scenes ([c21ebba](https://github.com/loonghao/umbrella_maya_plugin/commit/c21ebba9abd2fc10d846391a84e430387aa8dc95))
+
+
+### Bug Fixes
+
+* **detect:** tighten encoded payload filter and fail closed on truncated decode ([428663c](https://github.com/loonghao/umbrella_maya_plugin/commit/428663cc66daa5e2223f528a18f762f6fff9eb8b))
+
 ## [0.3.2](https://github.com/loonghao/umbrella_maya_plugin/compare/v0.3.1...v0.3.2) (2026-10-22)
 
 
