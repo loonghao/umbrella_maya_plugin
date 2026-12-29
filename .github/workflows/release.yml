@@ -94,7 +94,7 @@ jobs:
         with:
           targets: ${{ matrix.platform.rust_target }}
 
-      - uses: loonghao/vx@v0.8.36
+      - uses: vx-org/vx@v0.9.42
 
       - name: Cache Cargo
         uses: Swatinem/rust-cache@v2
